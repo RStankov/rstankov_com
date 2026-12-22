@@ -60,7 +60,7 @@ function Appearances({ filters, onSelect }: IAppearancesProps) {
               {appearances.length}
             </span>
           </header>
-          <div className="bg-white rounded-lg border border-gray-200 shadow-sm overflow-hidden divide-y divide-gray-100">
+          <div className="bg-white rounded-lg border border-gray-200 shadow-xs overflow-hidden divide-y divide-gray-100">
             {appearances.map((appearance, index) => (
               <Appearance key={index} appearance={appearance} />
             ))}
