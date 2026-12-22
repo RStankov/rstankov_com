@@ -8,7 +8,7 @@ export default function Page() {
       <div className="flex flex-row gap-5 items-center mt-6">
         <img
           src={AVATAR_IMAGE}
-          className="rounded-full size-20 ring-2 ring-brand shadow-sm shrink-0"
+          className="rounded-full size-20 ring-2 ring-brand shadow-xs shrink-0"
           alt="Radoslav Stankov"
         />
         <div>

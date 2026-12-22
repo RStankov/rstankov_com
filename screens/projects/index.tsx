@@ -60,7 +60,7 @@ export default function Page() {
           .
         </p>
       </div>
-      <div className="bg-white rounded-lg border border-gray-200 shadow-sm overflow-hidden divide-y divide-gray-100">
+      <div className="bg-white rounded-lg border border-gray-200 shadow-xs overflow-hidden divide-y divide-gray-100">
         {PROJECTS.map((project) => (
           <Project key={project.url} project={project} />
         ))}

@@ -2,7 +2,7 @@ import tailwind from 'eslint-plugin-tailwindcss';
 import tsParser from '@typescript-eslint/parser';
 
 export default [
-  ...tailwind.configs['flat/recommended'],
+  tailwind.configs.recommended,
   {
     files: ['**/*.{ts,tsx}'],
     languageOptions: {
@@ -10,7 +10,7 @@ export default [
     },
     settings: {
       tailwindcss: {
-        callees: ['cn', 'classnames', 'clsx'],
+        cssConfigPath: './screens/layout/styles.css',
       },
     },
     rules: {

@@ -21,7 +21,6 @@
     "skipLibCheck": true,
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-    "baseUrl": ".",
     "typeRoots": ["./node_modules/@types", "./types/"],
     "paths": {
       "~/*": ["./*"]

@@ -67,7 +67,7 @@ export default function Header() {
       </header>
       {open && (
         <nav
-          className="sm:hidden absolute top-full inset-x-0 z-10 bg-white border border-gray-200 shadow-sm rounded-lg flex flex-col gap-1 p-3"
+          className="sm:hidden absolute top-full inset-x-0 z-10 bg-white border border-gray-200 shadow-xs rounded-lg flex flex-col gap-1 p-3"
           onClick={() => setOpen(false)}
         >
           <NavLink href="/" label="Home" />
